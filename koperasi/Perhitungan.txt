@@ -1,0 +1,5 @@
+bunga = 0,05
+denda = 0,05
+info kredit = jumlah awal - pokok
+jumlah bayar kredit bulanan = (jumlah kredit : lama pinjam) + denda
+tabungan = tabungan awal + tabungan baru + bunga - penarikan
